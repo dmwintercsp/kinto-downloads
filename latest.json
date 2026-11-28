@@ -1,8 +1,8 @@
 {
-  "versionName": "0.19.1",
-  "versionCode": 146,
-  "apkPath": "/dmwintercsp/kinto-downloads/main/Kinto_0.19.1.apk.b64",
-  "sha256": "c09e3867258571d153a0387b1e7968d3fd5856ca7197333bb0c2de87a7460a18",
-  "sizeBytes": 2700297,
-  "notes": "0.19.1 - PR #27 test build (on the 0.19.0 release, PR not merged). Edge controls becomes a workspace: a dashboard with dedicated Slices, Rings, Sliders, Look, Handle and Edge settings screens, a bottom tab bar, and a Practice screen where you swipe in from a grip and rehearse the wheel without firing anything. The dashboard rolls up any missing Android grants under 'need attention'. The editor preview and the Home wheel now share the same drawing code, so the preview is the real wheel - your slices, app buttons, orb and rim levels included. Existing preferences carry over."
+  "versionName": "0.20.0",
+  "versionCode": 147,
+  "apkPath": "/dmwintercsp/kinto-downloads/main/Kinto_0.20.0.apk.b64",
+  "sha256": "99ceeb86e4be641409c0a4c52d2373607bcf8767792e18ae6841229f4cdba1a9",
+  "sizeBytes": 2700261,
+  "notes": "Kinto 0.20.0 - PR #28 (stacked on PR #27, neither merged). A housekeeping release with no visual change: the two orb drawables the code references (opal_field, optical_glint) are restored to the repo - they existed only on the build machine, which is why GitHub's own CI builds failed at compile while local builds passed. CI now also builds feature branches and runs a fast web-asset syntax check first. The stale version strings in the page title and header are removed, so nothing in the app mislabels its version anymore. Includes everything in 0.19.1: the Edge controls workspace and shared wheel preview."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
+  "versionCode": 151,
   "versionName": "0.20.0",
   "apkPath": "/dmwintercsp/kinto-downloads/main/Kinto_0.20.0.apk.b64",
-  "sha256": "faa8a095f08bfd73b066181a795eac6103a87659f19f55bb192f862945e50e5c",
-  "sizeBytes": 2706441,
-  "notes": "Drawer rebuilt: flat app rows, category chips in your wallpaper accent, a glass scrub rail that stops above the search bar, and a borderless glass long-press menu with Uninstall last in red. The drawer rises in and springs closed. Also includes the foundation update: design tokens wired to your wallpaper, shared spring motion, and a new reject haptic. Same 0.20.0 name, code 150 - installs over the previous build."
+  "sha256": "60b9960dec610ed8691b2832af0ccb91bd3a6b5c16965812f3b209de9b65852f",
+  "sizeBytes": 2707785,
+  "notes": "Drawer polish: denser chips, rail and bubble fixes, section headers now pin flush under the chip row with scrolled rows hidden above it, headers are opaque, the app count stays put, and the last pin is kept. Same 0.20.0 name, code 151 - installs over the previous build."
 }

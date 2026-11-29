@@ -1,8 +1,8 @@
 {
+  "versionCode": 150,
   "versionName": "0.20.0",
-  "versionCode": 147,
   "apkPath": "/dmwintercsp/kinto-downloads/main/Kinto_0.20.0.apk.b64",
-  "sha256": "99ceeb86e4be641409c0a4c52d2373607bcf8767792e18ae6841229f4cdba1a9",
-  "sizeBytes": 2700261,
-  "notes": "Kinto 0.20.0 - PR #28 (stacked on PR #27, neither merged). A housekeeping release with no visual change: the two orb drawables the code references (opal_field, optical_glint) are restored to the repo - they existed only on the build machine, which is why GitHub's own CI builds failed at compile while local builds passed. CI now also builds feature branches and runs a fast web-asset syntax check first. The stale version strings in the page title and header are removed, so nothing in the app mislabels its version anymore. Includes everything in 0.19.1: the Edge controls workspace and shared wheel preview."
+  "sha256": "faa8a095f08bfd73b066181a795eac6103a87659f19f55bb192f862945e50e5c",
+  "sizeBytes": 2706441,
+  "notes": "Drawer rebuilt: flat app rows, category chips in your wallpaper accent, a glass scrub rail that stops above the search bar, and a borderless glass long-press menu with Uninstall last in red. The drawer rises in and springs closed. Also includes the foundation update: design tokens wired to your wallpaper, shared spring motion, and a new reject haptic. Same 0.20.0 name, code 150 - installs over the previous build."
 }

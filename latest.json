@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
+  "versionCode": 153,
   "versionName": "0.20.0",
   "apkPath": "/dmwintercsp/kinto-downloads/main/Kinto_0.20.0.apk.b64",
-  "sha256": "60b9960dec610ed8691b2832af0ccb91bd3a6b5c16965812f3b209de9b65852f",
-  "sizeBytes": 2707785,
-  "notes": "Drawer polish: denser chips, rail and bubble fixes, section headers now pin flush under the chip row with scrolled rows hidden above it, headers are opaque, the app count stays put, and the last pin is kept. Same 0.20.0 name, code 151 - installs over the previous build."
+  "sha256": "01d73e4c6333cc73e1bd22e32ea9b10e3255d70080e8c1fecfbc42fa55c149c9",
+  "sizeBytes": 2709285,
+  "notes": "The Gleb pass, drawer first: rows slimmed to the design (48px rows, 36px icons, 15px names), the black slabs are gone - chips and section headers are glass and soft fades now, headers are small accent letters, and search is a clean pill with an icon. The scrub rail is the bump: its edge swells around your thumb like a drop in a tube, the accent disc rides inside it, letters magnify as you pass, and it springs flat on release. Includes the build 152 readability fix. Home keeps its current skin in this build. Code 153 - installs over 151."
 }
